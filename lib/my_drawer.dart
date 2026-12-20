@@ -62,7 +62,10 @@ class _MyDrawerState extends State<MyDrawer> {
                 const SizedBox(height: 10),
                 Text(
                   nom,
-                  style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                  style: const TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.bold,
+                  ),
                 ),
               ],
             ),

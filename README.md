@@ -32,6 +32,13 @@ Une petite boutique en ligne : l'utilisateur se connecte, consulte la liste des 
 - **E6** Connexion mémorisée avec `shared_preferences` (clés `connecte` et `nom`).
 - **E7** Dépôt GitHub public `ma_boutique` avec ce README.
 
+## Bonus réalisés
+
+- **Recherche** : un champ « Rechercher un produit » utilise `https://dummyjson.com/products/search?q=...` (fonction `chercherProduits` dans `api.dart`).
+- **Catégories** : des puces (`ChoiceChip`) chargent `https://dummyjson.com/products/category/...` (fonction `chargerCategorie`), par exemple `smartphones`.
+- **Note** : la note de chaque produit (`rating`) s'affiche avec une étoile `Icon(Icons.star)`, dans la liste et dans le détail.
+- **Rafraîchir** : tirer la liste vers le bas la recharge grâce à `RefreshIndicator`.
+
 ## Paquets utilisés
 
 - [`http`](https://pub.dev/packages/http) : télécharger les produits.

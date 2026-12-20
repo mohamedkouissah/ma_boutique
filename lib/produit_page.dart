@@ -8,6 +8,7 @@ class ProduitPage extends StatefulWidget {
   final num prix; // num : entier ou nombre à virgule
   final String image;
   final int stock;
+  final num note; // bonus : la note du produit (rating)
 
   const ProduitPage({
     super.key,
@@ -15,6 +16,7 @@ class ProduitPage extends StatefulWidget {
     required this.prix,
     required this.image,
     required this.stock,
+    required this.note,
   });
 
   @override
@@ -73,6 +75,14 @@ class _ProduitPageState extends State<ProduitPage> {
               'Stock : ${widget.stock}',
               style: const TextStyle(color: Colors.grey),
             ),
+            // Bonus : la note avec une étoile
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                const Icon(Icons.star, color: Colors.amber),
+                Text('${widget.note}'),
+              ],
+            ),
             const SizedBox(height: 20),
             // La quantité avec les boutons − et +
             Row(
@@ -102,7 +112,9 @@ class _ProduitPageState extends State<ProduitPage> {
               onPressed: () {
                 ScaffoldMessenger.of(context).showSnackBar(
                   SnackBar(
-                    content: Text('$quantite × ${widget.titre} ajouté(s) au panier'),
+                    content: Text(
+                      '$quantite × ${widget.titre} ajouté(s) au panier',
+                    ),
                   ),
                 );
               },
